@@ -31,6 +31,20 @@ ALTER USER 'sys_test'@'localhost' IDENTIFIED WITH mysql_native_password BY 'pass
 *Результатом работы должны быть скриншоты обозначенных заданий, а также простыня со всеми запросами.*
 
 ---
+### Решение 1
+
+База данных поднимается с помощью docker. Работа осуществляется через DBeaver
+
+Для 1.3
+![1.3](img/1.3.png)
+
+Для 1.5
+![1.5](img/1.5.png)
+
+Импорт в DBeaver: ПКМ по базе-> Инструменты -> Восстановить базу данных
+
+Для 1.8
+![sakila](img/1.8.png)
 
 ---
 
@@ -42,6 +56,27 @@ customer         | customer_id
 ```
 
 ---
+### Решение 2
+
+---
+|  |Название таблицы | Название первичного ключа|
+|--|-----------------|--------------------------|
+|1 |actor            |actor_id                  |
+|2 |address          |address_id                |
+|3 |category         |category_id               |
+|4 |city             |city_id                   |
+|5 |country          |country_id                |
+|6 |customer         |customer_id               |
+|7 |film             |film_id                   |
+|8 |film_actor       |actor_id, film_id         |
+|9 |film_category    |film_id, category_id      |
+|10|film_text        |film_id                   |
+|11|inventory        |inventory_id              |
+|12|language         |language_id               |
+|13|payment          |payment_id                |
+|14|rental           |rental_id                 |
+|15|staff            |staff_id                  |
+|16|store            |store_id                  |
 
 ---
 
@@ -57,5 +92,9 @@ customer         | customer_id
 *Результатом работы должны быть скриншоты обозначенных заданий, а также простыня со всеми запросами.*
 
 ---
+### Решение 3
+
+Для 3
+![3](img/3.png)
 
 ---
